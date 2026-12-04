@@ -89,29 +89,37 @@ def contains_sensitive_disclosure(query):
 # COMMON BANKING QUESTION RESPONSES
 # --------------------------------------------------
 
+
 def common_banking_response(query):
 
     q = query.lower()
+    q = re.sub(r"[^\w\s]", " ", q)
+    q = re.sub(r"\s+", " ", q).strip()
 
-    # Lost or stolen card
-    if any(word in q for word in [
-        "lost card", "lost my card", "stolen card",
-        "block my card", "block card", "freeze my card",
-        "debit card missing"
-    ]):
+    # LOST OR STOLEN DEBIT CARD
+    if (
+        ("lost" in q or "stolen" in q or "missing" in q)
+        and ("card" in q)
+    ) or (
+        "block my card" in q
+        or "block it" in q
+        or "freeze my card" in q
+    ):
 
         return (
             "If your debit card is lost or stolen, contact your "
             "bank immediately through its official helpline or "
             "mobile banking app and request that the card be "
-            "blocked. Check recent transactions and report any "
-            "unauthorized activity. Never share your PIN or OTP."
+            "blocked. Check your recent transactions and report "
+            "any unauthorized activity. Never share your PIN or OTP."
         )
 
-    # Duplicate transaction
+    # DUPLICATE TRANSACTION
     if any(word in q for word in [
-        "charged twice", "double charged",
-        "duplicate transaction", "charged two times"
+        "charged twice",
+        "double charged",
+        "duplicate transaction",
+        "charged two times"
     ]):
 
         return (
@@ -122,10 +130,13 @@ def common_banking_response(query):
             "support channel to raise a dispute."
         )
 
-    # Account balance
+    # ACCOUNT BALANCE
     if any(word in q for word in [
-        "check my balance", "account balance",
-        "balance enquiry", "check balance"
+        "check my balance",
+        "account balance",
+        "balance enquiry",
+        "check balance",
+        "check my account balance"
     ]):
 
         return (
@@ -135,12 +146,15 @@ def common_banking_response(query):
             "Use only official banking channels."
         )
 
-    # ATM cash not dispensed
+    # ATM CASH NOT DISPENSED
     if (
-        "atm" in q and
-        any(word in q for word in [
-            "cash not dispensed", "money not received",
-            "cash not received", "deducted"
+        "atm" in q
+        and any(word in q for word in [
+            "cash not dispensed",
+            "money not received",
+            "cash not received",
+            "deducted",
+            "did not dispense"
         ])
     ):
 
@@ -152,11 +166,24 @@ def common_banking_response(query):
             "channel to report the issue."
         )
 
-    # Bank transfer
-    if any(word in q for word in [
-        "transfer not received", "transfer not arrived",
-        "money not received", "payment not received"
-    ]):
+    # BANK TRANSFER NOT RECEIVED
+    if (
+        any(word in q for word in [
+            "transfer",
+            "payment",
+            "sent money",
+            "bank transfer"
+        ])
+        and any(word in q for word in [
+            "not arrived",
+            "not received",
+            "has not arrived",
+            "hasn't arrived",
+            "not credited",
+            "not reached",
+            "missing"
+        ])
+    ):
 
         return (
             "If your bank transfer has not arrived, check the "
@@ -166,6 +193,7 @@ def common_banking_response(query):
         )
 
     return None
+
 
 
 # --------------------------------------------------
