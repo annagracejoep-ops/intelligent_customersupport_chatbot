@@ -1,5 +1,6 @@
 # intelligent_customersupport_chatbot
 # Intelligent Customer Support Chatbot Using NLP and Generative AI
+https://intelligentcustomersupportchatbot-lb7lzgh9rwuen8djqcwk4w.streamlit.app/ this is the link of the chatbot created in streamlit
 
 ## 1. Project Overview
 
