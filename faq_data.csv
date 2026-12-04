@@ -1,0 +1,386 @@
+question,answer,intent
+Please help me with my card.  It won't activate.,"To address your request regarding 'activate my card', please utilize your mobile app or contact banking support.",activate_my_card
+I tired but an unable to activate my card.,"To address your request regarding 'activate my card', please utilize your mobile app or contact banking support.",activate_my_card
+I want to start using my card.,"To address your request regarding 'activate my card', please utilize your mobile app or contact banking support.",activate_my_card
+How do I verify my new card?,"To address your request regarding 'activate my card', please utilize your mobile app or contact banking support.",activate_my_card
+I tried activating my plug-in and it didn't piece of work,"To address your request regarding 'activate my card', please utilize your mobile app or contact banking support.",activate_my_card
+I want to open an account for my children,"To address your request regarding 'age limit', please utilize your mobile app or contact banking support.",age_limit
+How old do you need to be to use the banks services?,"To address your request regarding 'age limit', please utilize your mobile app or contact banking support.",age_limit
+Whats the minimum age to have an account,"To address your request regarding 'age limit', please utilize your mobile app or contact banking support.",age_limit
+Can my children open an account?,"To address your request regarding 'age limit', please utilize your mobile app or contact banking support.",age_limit
+How old do I need to be?,"To address your request regarding 'age limit', please utilize your mobile app or contact banking support.",age_limit
+"Hi, I have an apple watch. How do I use it to top up my card?","To address your request regarding 'apple pay or google pay', please utilize your mobile app or contact banking support.",apple_pay_or_google_pay
+Can I use google pay to top up?,"To address your request regarding 'apple pay or google pay', please utilize your mobile app or contact banking support.",apple_pay_or_google_pay
+why top up is not working even if I got my American Express in Apple Bay?,"To address your request regarding 'apple pay or google pay', please utilize your mobile app or contact banking support.",apple_pay_or_google_pay
+Can I deposit money using Apple Pay?,"To address your request regarding 'apple pay or google pay', please utilize your mobile app or contact banking support.",apple_pay_or_google_pay
+Can I use google pay for topping -up,"To address your request regarding 'apple pay or google pay', please utilize your mobile app or contact banking support.",apple_pay_or_google_pay
+I can use this card at which ATMs?,"To address your request regarding 'atm support', please utilize your mobile app or contact banking support.",atm_support
+Can I use the card at any cash machine?,"To address your request regarding 'atm support', please utilize your mobile app or contact banking support.",atm_support
+What locations can I get money from?,"To address your request regarding 'atm support', please utilize your mobile app or contact banking support.",atm_support
+What ATMs take this card?,"To address your request regarding 'atm support', please utilize your mobile app or contact banking support.",atm_support
+Which ATM's can I use to make a withdrawal?,"To address your request regarding 'atm support', please utilize your mobile app or contact banking support.",atm_support
+Can I add money automatically to my account while traveling?,"To address your request regarding 'automatic top up', please utilize your mobile app or contact banking support.",automatic_top_up
+i need help finding the auto top up option.,"To address your request regarding 'automatic top up', please utilize your mobile app or contact banking support.",automatic_top_up
+What are the maximum amount you can do for auto top-up?,"To address your request regarding 'automatic top up', please utilize your mobile app or contact banking support.",automatic_top_up
+I can't find the auto-top up option.,"To address your request regarding 'automatic top up', please utilize your mobile app or contact banking support.",automatic_top_up
+Does the auto top-up have any limits?,"To address your request regarding 'automatic top up', please utilize your mobile app or contact banking support.",automatic_top_up
+help my money isnt showing up,"To address your request regarding 'balance not updated after bank transfer', please utilize your mobile app or contact banking support.",balance_not_updated_after_bank_transfer
+how do i see what i transferred,"To address your request regarding 'balance not updated after bank transfer', please utilize your mobile app or contact banking support.",balance_not_updated_after_bank_transfer
+Hello. Can you help figure out why the recent transfer from my UK bank account isn't showing up?,"To address your request regarding 'balance not updated after bank transfer', please utilize your mobile app or contact banking support.",balance_not_updated_after_bank_transfer
+I've made a transfer from France two days ago but I was wondering if international transfers take longer to arrive because it hasn't made it yet.,"To address your request regarding 'balance not updated after bank transfer', please utilize your mobile app or contact banking support.",balance_not_updated_after_bank_transfer
+After I transferred money the balance remained the same.,"To address your request regarding 'balance not updated after bank transfer', please utilize your mobile app or contact banking support.",balance_not_updated_after_bank_transfer
+Why is my last cheque deposit taking so long?,"To address your request regarding 'balance not updated after cheque or cash deposit', please utilize your mobile app or contact banking support.",balance_not_updated_after_cheque_or_cash_deposit
+I am still waiting for a the cash I deposited this morning,"To address your request regarding 'balance not updated after cheque or cash deposit', please utilize your mobile app or contact banking support.",balance_not_updated_after_cheque_or_cash_deposit
+"I tried using a check to update my balance, but it isn't work? Is something wrong?","To address your request regarding 'balance not updated after cheque or cash deposit', please utilize your mobile app or contact banking support.",balance_not_updated_after_cheque_or_cash_deposit
+I deposited cash but it isn't showing up in my account,"To address your request regarding 'balance not updated after cheque or cash deposit', please utilize your mobile app or contact banking support.",balance_not_updated_after_cheque_or_cash_deposit
+I put some cash into my account but it's not displaying that on my balance.,"To address your request regarding 'balance not updated after cheque or cash deposit', please utilize your mobile app or contact banking support.",balance_not_updated_after_cheque_or_cash_deposit
+is there something blocking me from making transfers,"To address your request regarding 'beneficiary not allowed', please utilize your mobile app or contact banking support.",beneficiary_not_allowed
+What are the reasons for my beneficiary not being allowed?,"To address your request regarding 'beneficiary not allowed', please utilize your mobile app or contact banking support.",beneficiary_not_allowed
+Is there something wrong with the transferring functions? I keep trying to transfer funds and only get an error message.,"To address your request regarding 'beneficiary not allowed', please utilize your mobile app or contact banking support.",beneficiary_not_allowed
+What are the reasons a beneficiary would be denied?,"To address your request regarding 'beneficiary not allowed', please utilize your mobile app or contact banking support.",beneficiary_not_allowed
+A transfer to my account was denied.,"To address your request regarding 'beneficiary not allowed', please utilize your mobile app or contact banking support.",beneficiary_not_allowed
+Cancel a transaction,"To address your request regarding 'cancel transfer', please utilize your mobile app or contact banking support.",cancel_transfer
+Am I able to cancel a transfer I just made,"To address your request regarding 'cancel transfer', please utilize your mobile app or contact banking support.",cancel_transfer
+"I needed to make a payment on my account, but I typed in the incorrect number.  The app won't allow me to cancel this transaction.  I need it cancelled ASAP!!","To address your request regarding 'cancel transfer', please utilize your mobile app or contact banking support.",cancel_transfer
+I made a mistake this morning when I did a transfer. How do I reverse it?,"To address your request regarding 'cancel transfer', please utilize your mobile app or contact banking support.",cancel_transfer
+Can I cancel a transaction?,"To address your request regarding 'cancel transfer', please utilize your mobile app or contact banking support.",cancel_transfer
+Are there any express fees if i want my new card faster?,"To address your request regarding 'card about to expire', please utilize your mobile app or contact banking support.",card_about_to_expire
+Do I need to do something to get a new card once it expires?,"To address your request regarding 'card about to expire', please utilize your mobile app or contact banking support.",card_about_to_expire
+"I am overseas in China, can I get a replacement card?","To address your request regarding 'card about to expire', please utilize your mobile app or contact banking support.",card_about_to_expire
+Can I get a new card with new expiration date in China?,"To address your request regarding 'card about to expire', please utilize your mobile app or contact banking support.",card_about_to_expire
+Are there restrictions on new cards in China?,"To address your request regarding 'card about to expire', please utilize your mobile app or contact banking support.",card_about_to_expire
+Is there anywhere I can't use my card?,"To address your request regarding 'card acceptance', please utilize your mobile app or contact banking support.",card_acceptance
+In which stores can I shop with this card?,"To address your request regarding 'card acceptance', please utilize your mobile app or contact banking support.",card_acceptance
+How do I know where I can use my card?,"To address your request regarding 'card acceptance', please utilize your mobile app or contact banking support.",card_acceptance
+Can I tell what business will take this card?,"To address your request regarding 'card acceptance', please utilize your mobile app or contact banking support.",card_acceptance
+Are there businesses that don't accept this card?,"To address your request regarding 'card acceptance', please utilize your mobile app or contact banking support.",card_acceptance
+I am still waiting on my card?,"To address your request regarding 'card arrival', please utilize your mobile app or contact banking support.",card_arrival
+What can I do if my card still hasn't arrived after 2 weeks?,"To address your request regarding 'card arrival', please utilize your mobile app or contact banking support.",card_arrival
+I have been waiting over a week. Is the card still coming?,"To address your request regarding 'card arrival', please utilize your mobile app or contact banking support.",card_arrival
+Can I track my card while it is in the process of delivery?,"To address your request regarding 'card arrival', please utilize your mobile app or contact banking support.",card_arrival
+"How do I know if I will get my card, or if it is lost?","To address your request regarding 'card arrival', please utilize your mobile app or contact banking support.",card_arrival
+Can it specifically be delivered on a certain date?,"To address your request regarding 'card delivery estimate', please utilize your mobile app or contact banking support.",card_delivery_estimate
+I need to get my card quickly,"To address your request regarding 'card delivery estimate', please utilize your mobile app or contact banking support.",card_delivery_estimate
+When can I expect my card? I live in the US.,"To address your request regarding 'card delivery estimate', please utilize your mobile app or contact banking support.",card_delivery_estimate
+Help! When will the card arrive at my home?,"To address your request regarding 'card delivery estimate', please utilize your mobile app or contact banking support.",card_delivery_estimate
+Can I get my card fast tracked?,"To address your request regarding 'card delivery estimate', please utilize your mobile app or contact banking support.",card_delivery_estimate
+My card has been found. Is there any way for me to put it back into the app?,"To address your request regarding 'card linking', please utilize your mobile app or contact banking support.",card_linking
+I was able to find my card. How to I go about putting it into my app?,"To address your request regarding 'card linking', please utilize your mobile app or contact banking support.",card_linking
+how do I get my card to show in the app?,"To address your request regarding 'card linking', please utilize your mobile app or contact banking support.",card_linking
+I just got my card.  It's not linked yet--how do I do that?,"To address your request regarding 'card linking', please utilize your mobile app or contact banking support.",card_linking
+"lost card found, want to put it back in app","To address your request regarding 'card linking', please utilize your mobile app or contact banking support.",card_linking
+I can't use my card because it is not working.,"To address your request regarding 'card not working', please utilize your mobile app or contact banking support.",card_not_working
+I can't seem to be able to use my card,"To address your request regarding 'card not working', please utilize your mobile app or contact banking support.",card_not_working
+"My card isn't working at all, I need assistance. It's really frustrating.","To address your request regarding 'card not working', please utilize your mobile app or contact banking support.",card_not_working
+Can you tell me what the problem with my card is? It was declined at a restaurant today.,"To address your request regarding 'card not working', please utilize your mobile app or contact banking support.",card_not_working
+How do I fix a broken card?,"To address your request regarding 'card not working', please utilize your mobile app or contact banking support.",card_not_working
+There was a fee charged when I paid with my card.,"To address your request regarding 'card payment fee charged', please utilize your mobile app or contact banking support.",card_payment_fee_charged
+I received a fee I should not have.,"To address your request regarding 'card payment fee charged', please utilize your mobile app or contact banking support.",card_payment_fee_charged
+Why am I being a charged for using my card?,"To address your request regarding 'card payment fee charged', please utilize your mobile app or contact banking support.",card_payment_fee_charged
+Tell me why there is a fee for a card payment.,"To address your request regarding 'card payment fee charged', please utilize your mobile app or contact banking support.",card_payment_fee_charged
+I don't understand why I'm being charged for using my card.,"To address your request regarding 'card payment fee charged', please utilize your mobile app or contact banking support.",card_payment_fee_charged
+There's a payment with my card that I didn't perform. I don't know that name shown.,"To address your request regarding 'card payment not recognised', please utilize your mobile app or contact banking support.",card_payment_not_recognised
+My statement indicates I made a payment to an unfamiliar merchant.,"To address your request regarding 'card payment not recognised', please utilize your mobile app or contact banking support.",card_payment_not_recognised
+"There's a payment with my card that I definitely didn't do myself, never seen that name before.","To address your request regarding 'card payment not recognised', please utilize your mobile app or contact banking support.",card_payment_not_recognised
+Help! In the app there is a payment that I don't remember.,"To address your request regarding 'card payment not recognised', please utilize your mobile app or contact banking support.",card_payment_not_recognised
+I don't understand where this charge came from.,"To address your request regarding 'card payment not recognised', please utilize your mobile app or contact banking support.",card_payment_not_recognised
+"Last Saturday, I was charged extra for the exchange rate on my payment. Is something wrong?","To address your request regarding 'card payment wrong exchange rate', please utilize your mobile app or contact banking support.",card_payment_wrong_exchange_rate
+"Hi, I am disappointed to see such a bad exchange rate and hope you can assist me. Would you be able to confirm the official interbank exchange rate for me?","To address your request regarding 'card payment wrong exchange rate', please utilize your mobile app or contact banking support.",card_payment_wrong_exchange_rate
+I think the currency exchange that's been applied is wrong.,"To address your request regarding 'card payment wrong exchange rate', please utilize your mobile app or contact banking support.",card_payment_wrong_exchange_rate
+The exchange rate I was charged for a purchase was not right.,"To address your request regarding 'card payment wrong exchange rate', please utilize your mobile app or contact banking support.",card_payment_wrong_exchange_rate
+Can you please explain why the exchange rate for the item I bought is wrong?,"To address your request regarding 'card payment wrong exchange rate', please utilize your mobile app or contact banking support.",card_payment_wrong_exchange_rate
+What do I do if the ATM took my card?,"To address your request regarding 'card swallowed', please utilize your mobile app or contact banking support.",card_swallowed
+What do I do now my credit card has been swallowed by the ATM?,"To address your request regarding 'card swallowed', please utilize your mobile app or contact banking support.",card_swallowed
+An ATM machine didn't give me back my card.,"To address your request regarding 'card swallowed', please utilize your mobile app or contact banking support.",card_swallowed
+"My card got trapped inside an ATM, what should I do?","To address your request regarding 'card swallowed', please utilize your mobile app or contact banking support.",card_swallowed
+What do I do if I can't get my card out of the ATM?,"To address your request regarding 'card swallowed', please utilize your mobile app or contact banking support.",card_swallowed
+Why is there a charge when I took out money?,"To address your request regarding 'cash withdrawal charge', please utilize your mobile app or contact banking support.",cash_withdrawal_charge
+Why have I been charged a fee for cash withdrawal?,"To address your request regarding 'cash withdrawal charge', please utilize your mobile app or contact banking support.",cash_withdrawal_charge
+I made a cash withdrawl and there is a charge.  What is this?,"To address your request regarding 'cash withdrawal charge', please utilize your mobile app or contact banking support.",cash_withdrawal_charge
+I am inquiring about why there was an extra fee charged when I used an ATM.,"To address your request regarding 'cash withdrawal charge', please utilize your mobile app or contact banking support.",cash_withdrawal_charge
+Why am I being charged extra when I withdrew money?,"To address your request regarding 'cash withdrawal charge', please utilize your mobile app or contact banking support.",cash_withdrawal_charge
+I looked on the app and it says I withdrew cash.  I didn't!,"To address your request regarding 'cash withdrawal not recognised', please utilize your mobile app or contact banking support.",cash_withdrawal_not_recognised
+I didn't withdraw the amount of cash that is showing up in the app.,"To address your request regarding 'cash withdrawal not recognised', please utilize your mobile app or contact banking support.",cash_withdrawal_not_recognised
+"I saw on the app that a cash withdrawal was completed on my account; however, I did not complete it.","To address your request regarding 'cash withdrawal not recognised', please utilize your mobile app or contact banking support.",cash_withdrawal_not_recognised
+I got a notice from my app that I withdrew cash but I don't remember doing so. How do I fix this?,"To address your request regarding 'cash withdrawal not recognised', please utilize your mobile app or contact banking support.",cash_withdrawal_not_recognised
+"Someone has a copy of my card !! I definitely still have it here but someone just made a 500£ cash withdrawal, HELP!","To address your request regarding 'cash withdrawal not recognised', please utilize your mobile app or contact banking support.",cash_withdrawal_not_recognised
+Is it possible for me to change my PIN number?,"To address your request regarding 'change pin', please utilize your mobile app or contact banking support.",change_pin
+What are the steps to change my PIN to something else?,"To address your request regarding 'change pin', please utilize your mobile app or contact banking support.",change_pin
+In what way can I change my PIN and where do I need to be?,"To address your request regarding 'change pin', please utilize your mobile app or contact banking support.",change_pin
+Can I change my PIN at any cash machines?,"To address your request regarding 'change pin', please utilize your mobile app or contact banking support.",change_pin
+I need to make my card PIN a different number,"To address your request regarding 'change pin', please utilize your mobile app or contact banking support.",change_pin
+I think someone is using my card without my permission!,"To address your request regarding 'compromised card', please utilize your mobile app or contact banking support.",compromised_card
+What do I do if I detect fraudulent use on my car?,"To address your request regarding 'compromised card', please utilize your mobile app or contact banking support.",compromised_card
+I think my account has been hacked there are charges on there I don't recognize.,"To address your request regarding 'compromised card', please utilize your mobile app or contact banking support.",compromised_card
+I don't recognize some transactions.  Is someone else using it?,"To address your request regarding 'compromised card', please utilize your mobile app or contact banking support.",compromised_card
+I just got an email in confirming my purchase with my card. I login to the mobile app on the card and found out there are several purchase were made without me aware of it. Evidently someone had stole my card information and made these fraudulent purchase. I need the transaction to be reverse and have my card suspended.,"To address your request regarding 'compromised card', please utilize your mobile app or contact banking support.",compromised_card
+Should i uninstall the app before i try it again?,"To address your request regarding 'contactless not working', please utilize your mobile app or contact banking support.",contactless_not_working
+How come when I tried to pay contactless at the bus it didnt work?,"To address your request regarding 'contactless not working', please utilize your mobile app or contact banking support.",contactless_not_working
+Why is my contactless not working?,"To address your request regarding 'contactless not working', please utilize your mobile app or contact banking support.",contactless_not_working
+My contactless payments don't work.,"To address your request regarding 'contactless not working', please utilize your mobile app or contact banking support.",contactless_not_working
+how many days processing new card?,"To address your request regarding 'contactless not working', please utilize your mobile app or contact banking support.",contactless_not_working
+Which countries are you available in?,"To address your request regarding 'country support', please utilize your mobile app or contact banking support.",country_support
+Where are you cards supported?,"To address your request regarding 'country support', please utilize your mobile app or contact banking support.",country_support
+How do I get a card if I live in the US?,"To address your request regarding 'country support', please utilize your mobile app or contact banking support.",country_support
+Please list the countries you support.,"To address your request regarding 'country support', please utilize your mobile app or contact banking support.",country_support
+Are these cards available in europe?,"To address your request regarding 'country support', please utilize your mobile app or contact banking support.",country_support
+I'm not sure why my card didn't work,"To address your request regarding 'declined card payment', please utilize your mobile app or contact banking support.",declined_card_payment
+My card is not working at stores.,"To address your request regarding 'declined card payment', please utilize your mobile app or contact banking support.",declined_card_payment
+Do you know why my card payment has been declined?,"To address your request regarding 'declined card payment', please utilize your mobile app or contact banking support.",declined_card_payment
+Why isn't my card working? I was pumped to use my new card but it keeps getting declined. Help please.,"To address your request regarding 'declined card payment', please utilize your mobile app or contact banking support.",declined_card_payment
+I could not use my card in a store.,"To address your request regarding 'declined card payment', please utilize your mobile app or contact banking support.",declined_card_payment
+"I tried to withdraw cash and got declined, why is that?","To address your request regarding 'declined cash withdrawal', please utilize your mobile app or contact banking support.",declined_cash_withdrawal
+Why was I declined when I tried to get my money?,"To address your request regarding 'declined cash withdrawal', please utilize your mobile app or contact banking support.",declined_cash_withdrawal
+I could not access my money at the ATM,"To address your request regarding 'declined cash withdrawal', please utilize your mobile app or contact banking support.",declined_cash_withdrawal
+"i needed money for a night out with the girls but i was declined, why?","To address your request regarding 'declined cash withdrawal', please utilize your mobile app or contact banking support.",declined_cash_withdrawal
+Why was I blocked from withdrawing from the ATM?,"To address your request regarding 'declined cash withdrawal', please utilize your mobile app or contact banking support.",declined_cash_withdrawal
+"Transfer unable to be completed, states 'declined'","To address your request regarding 'declined transfer', please utilize your mobile app or contact banking support.",declined_transfer
+Why was my transfer request decline?,"To address your request regarding 'declined transfer', please utilize your mobile app or contact banking support.",declined_transfer
+My transfer was rejected,"To address your request regarding 'declined transfer', please utilize your mobile app or contact banking support.",declined_transfer
+I tried to buy something online yesterday and got a message saying declined. I tried again today and got the same message. What's the problem?,"To address your request regarding 'declined transfer', please utilize your mobile app or contact banking support.",declined_transfer
+"I am having trouble doing a transfer. A ""Decline "" message appears after making the transfer.","To address your request regarding 'declined transfer', please utilize your mobile app or contact banking support.",declined_transfer
+"Hi, i found a large amount payment in my old statements which i am sure was not made by me. I am aware that the time has passed but is there a way to raise a dispute for this payment now?","To address your request regarding 'direct debit payment not recognised', please utilize your mobile app or contact banking support.",direct_debit_payment_not_recognised
+what is the word?,"To address your request regarding 'direct debit payment not recognised', please utilize your mobile app or contact banking support.",direct_debit_payment_not_recognised
+Please help my find out why there is an odd direct debit in my records.,"To address your request regarding 'direct debit payment not recognised', please utilize your mobile app or contact banking support.",direct_debit_payment_not_recognised
+I am seeing in the App a diret debit that its not mine,"To address your request regarding 'direct debit payment not recognised', please utilize your mobile app or contact banking support.",direct_debit_payment_not_recognised
+There is a direct debit payment that I did not make.,"To address your request regarding 'direct debit payment not recognised', please utilize your mobile app or contact banking support.",direct_debit_payment_not_recognised
+Do the disposable cards have any restrictions on them?,"To address your request regarding 'disposable card limits', please utilize your mobile app or contact banking support.",disposable_card_limits
+How many times can I use a virtual card?,"To address your request regarding 'disposable card limits', please utilize your mobile app or contact banking support.",disposable_card_limits
+A friend was telling me about her disposable cards. What would I have to do to be able to get that feature?,"To address your request regarding 'disposable card limits', please utilize your mobile app or contact banking support.",disposable_card_limits
+Can I have more disposable cards?,"To address your request regarding 'disposable card limits', please utilize your mobile app or contact banking support.",disposable_card_limits
+"i tried using a virtual card for a hotel but it didn't work, why not","To address your request regarding 'disposable card limits', please utilize your mobile app or contact banking support.",disposable_card_limits
+I am interested in changing my personal details.,"To address your request regarding 'edit personal details', please utilize your mobile app or contact banking support.",edit_personal_details
+I am here to change my adress.,"To address your request regarding 'edit personal details', please utilize your mobile app or contact banking support.",edit_personal_details
+I'd like to make some changes to my personal information.,"To address your request regarding 'edit personal details', please utilize your mobile app or contact banking support.",edit_personal_details
+I would like to change my name after marriage.,"To address your request regarding 'edit personal details', please utilize your mobile app or contact banking support.",edit_personal_details
+I would like to change my adress,"To address your request regarding 'edit personal details', please utilize your mobile app or contact banking support.",edit_personal_details
+How much is the exchange fee?,"To address your request regarding 'exchange charge', please utilize your mobile app or contact banking support.",exchange_charge
+Are there any hidden extra fees for currency exchanges?,"To address your request regarding 'exchange charge', please utilize your mobile app or contact banking support.",exchange_charge
+If I exchange currencies on a frequent basis can I receive a discount?,"To address your request regarding 'exchange charge', please utilize your mobile app or contact banking support.",exchange_charge
+Is there any cost to change foreign money to local?,"To address your request regarding 'exchange charge', please utilize your mobile app or contact banking support.",exchange_charge
+What are the currency exchange fees?,"To address your request regarding 'exchange charge', please utilize your mobile app or contact banking support.",exchange_charge
+What is my money worth in other countries?,"To address your request regarding 'exchange rate', please utilize your mobile app or contact banking support.",exchange_rate
+Will my money be of equal value when I travel abroad?,"To address your request regarding 'exchange rate', please utilize your mobile app or contact banking support.",exchange_rate
+Do you know the rate of exchange?,"To address your request regarding 'exchange rate', please utilize your mobile app or contact banking support.",exchange_rate
+What foreign exchange rate will I get on weekdays and on the weekends?,"To address your request regarding 'exchange rate', please utilize your mobile app or contact banking support.",exchange_rate
+What is the exchange looking like?,"To address your request regarding 'exchange rate', please utilize your mobile app or contact banking support.",exchange_rate
+Can I change from AUD to GBP?,"To address your request regarding 'exchange via app', please utilize your mobile app or contact banking support.",exchange_via_app
+"I need to exchange between different currencies, like GBP and USD. Can I do that with your app?","To address your request regarding 'exchange via app', please utilize your mobile app or contact banking support.",exchange_via_app
+How can I change to another currency?,"To address your request regarding 'exchange via app', please utilize your mobile app or contact banking support.",exchange_via_app
+Does the app allowing exchanges between USD and GBP,"To address your request regarding 'exchange via app', please utilize your mobile app or contact banking support.",exchange_via_app
+What if I need to use GBP instead of USD?,"To address your request regarding 'exchange via app', please utilize your mobile app or contact banking support.",exchange_via_app
+Why is there an extra fee on my statement?,"To address your request regarding 'extra charge on statement', please utilize your mobile app or contact banking support.",extra_charge_on_statement
+Why did they charge me an extra $1?,"To address your request regarding 'extra charge on statement', please utilize your mobile app or contact banking support.",extra_charge_on_statement
+Why is there a 1 euro fee on my statement?,"To address your request regarding 'extra charge on statement', please utilize your mobile app or contact banking support.",extra_charge_on_statement
+Why do I see an extra £1 charge on my statement?,"To address your request regarding 'extra charge on statement', please utilize your mobile app or contact banking support.",extra_charge_on_statement
+I am inquiring about a $1 charge on my statement.,"To address your request regarding 'extra charge on statement', please utilize your mobile app or contact banking support.",extra_charge_on_statement
+What is happening?  I have tried to transfer money 5x already.  Is the system down?  This shouldnt be happening as this is a basic transfer.,"To address your request regarding 'failed transfer', please utilize your mobile app or contact banking support.",failed_transfer
+Is there a reason that my transfer failed?,"To address your request regarding 'failed transfer', please utilize your mobile app or contact banking support.",failed_transfer
+Why didn't my transfer complete?,"To address your request regarding 'failed transfer', please utilize your mobile app or contact banking support.",failed_transfer
+Why was I unable to finish this transfer?,"To address your request regarding 'failed transfer', please utilize your mobile app or contact banking support.",failed_transfer
+"I have made 5 attempts to make a very standard survey, yet I can't get it to work. What is the problem? Is there an issue related to your system?","To address your request regarding 'failed transfer', please utilize your mobile app or contact banking support.",failed_transfer
+How many different currencies can I hold money in?,"To address your request regarding 'fiat currency support', please utilize your mobile app or contact banking support.",fiat_currency_support
+Do you allow currency exchanges?,"To address your request regarding 'fiat currency support', please utilize your mobile app or contact banking support.",fiat_currency_support
+How many currencies can I have money in in my account?,"To address your request regarding 'fiat currency support', please utilize your mobile app or contact banking support.",fiat_currency_support
+Is the EUR accepted for exchanges?,"To address your request regarding 'fiat currency support', please utilize your mobile app or contact banking support.",fiat_currency_support
+Is it okay to hold money in multiple currencies?,"To address your request regarding 'fiat currency support', please utilize your mobile app or contact banking support.",fiat_currency_support
+What do you use disposable cards on?,"To address your request regarding 'get disposable virtual card', please utilize your mobile app or contact banking support.",get_disposable_virtual_card
+How do I get a disposable virtual card as well?,"To address your request regarding 'get disposable virtual card', please utilize your mobile app or contact banking support.",get_disposable_virtual_card
+"I want a disposable virtual card, how do I do that?","To address your request regarding 'get disposable virtual card', please utilize your mobile app or contact banking support.",get_disposable_virtual_card
+What are the disposable cards for?,"To address your request regarding 'get disposable virtual card', please utilize your mobile app or contact banking support.",get_disposable_virtual_card
+I need a disposable virtual card. Please tell me how to order one.,"To address your request regarding 'get disposable virtual card', please utilize your mobile app or contact banking support.",get_disposable_virtual_card
+"I'm not sure what to do about the PIN, because I don't have one yet.","To address your request regarding 'get physical card', please utilize your mobile app or contact banking support.",get_physical_card
+Is my PIN sent separably?,"To address your request regarding 'get physical card', please utilize your mobile app or contact banking support.",get_physical_card
+Where can I get my card PIN?,"To address your request regarding 'get physical card', please utilize your mobile app or contact banking support.",get_physical_card
+my pin hasn't arrived in the post! How do I cancel it or get a new one?,"To address your request regarding 'get physical card', please utilize your mobile app or contact banking support.",get_physical_card
+Where is the card PIN located?,"To address your request regarding 'get physical card', please utilize your mobile app or contact banking support.",get_physical_card
+Are extra charges added for sending out additional cards?,"To address your request regarding 'getting spare card', please utilize your mobile app or contact banking support.",getting_spare_card
+I'd like to order an additional card,"To address your request regarding 'getting spare card', please utilize your mobile app or contact banking support.",getting_spare_card
+I want some extra physical cards.,"To address your request regarding 'getting spare card', please utilize your mobile app or contact banking support.",getting_spare_card
+"I would like open a second card for my daughter, how can you assist me?","To address your request regarding 'getting spare card', please utilize your mobile app or contact banking support.",getting_spare_card
+Am I gonna be charged for sending out more cards?,"To address your request regarding 'getting spare card', please utilize your mobile app or contact banking support.",getting_spare_card
+"I would like to order a virtual card, where can I get one?","To address your request regarding 'getting virtual card', please utilize your mobile app or contact banking support.",getting_virtual_card
+"I need to order a new virtual card, how do I do that?","To address your request regarding 'getting virtual card', please utilize your mobile app or contact banking support.",getting_virtual_card
+How can I sign up for a virtual card?,"To address your request regarding 'getting virtual card', please utilize your mobile app or contact banking support.",getting_virtual_card
+I haven't received my virtual card yet!!,"To address your request regarding 'getting virtual card', please utilize your mobile app or contact banking support.",getting_virtual_card
+Can you give me a virtual card?,"To address your request regarding 'getting virtual card', please utilize your mobile app or contact banking support.",getting_virtual_card
+Has there been any activity on my card today?,"To address your request regarding 'lost or stolen card', please utilize your mobile app or contact banking support.",lost_or_stolen_card
+I lost my wallet and all my cards were in it.,"To address your request regarding 'lost or stolen card', please utilize your mobile app or contact banking support.",lost_or_stolen_card
+I'm panicking!  I lost my card!  Help!,"To address your request regarding 'lost or stolen card', please utilize your mobile app or contact banking support.",lost_or_stolen_card
+I need to report a stolen card,"To address your request regarding 'lost or stolen card', please utilize your mobile app or contact banking support.",lost_or_stolen_card
+How do I replace a stolen card?,"To address your request regarding 'lost or stolen card', please utilize your mobile app or contact banking support.",lost_or_stolen_card
+"My phone was stolen, what should I do first?","To address your request regarding 'lost or stolen phone', please utilize your mobile app or contact banking support.",lost_or_stolen_phone
+"My phone was stolen, what should I do?","To address your request regarding 'lost or stolen phone', please utilize your mobile app or contact banking support.",lost_or_stolen_phone
+"I lost my phone, what should I do?","To address your request regarding 'lost or stolen phone', please utilize your mobile app or contact banking support.",lost_or_stolen_phone
+"Someone has stolen my phone, what should I do?","To address your request regarding 'lost or stolen phone', please utilize your mobile app or contact banking support.",lost_or_stolen_phone
+I think I lost my phone.  Is there a way to prevent anyone from getting into my account on it?,"To address your request regarding 'lost or stolen phone', please utilize your mobile app or contact banking support.",lost_or_stolen_phone
+How much does it cost for a physical card?,"To address your request regarding 'order physical card', please utilize your mobile app or contact banking support.",order_physical_card
+Where can the cards be delivered?,"To address your request regarding 'order physical card', please utilize your mobile app or contact banking support.",order_physical_card
+What do i do to get a physical card?,"To address your request regarding 'order physical card', please utilize your mobile app or contact banking support.",order_physical_card
+Can I request a card?,"To address your request regarding 'order physical card', please utilize your mobile app or contact banking support.",order_physical_card
+Do I have to pay for a physical card?,"To address your request regarding 'order physical card', please utilize your mobile app or contact banking support.",order_physical_card
+Help me!  I don't know what my password is.,"To address your request regarding 'passcode forgotten', please utilize your mobile app or contact banking support.",passcode_forgotten
+"I thought I knew my password but I guess I was wrong, what can I do now?","To address your request regarding 'passcode forgotten', please utilize your mobile app or contact banking support.",passcode_forgotten
+I am unable to access my app due to forgetting my passcode.,"To address your request regarding 'passcode forgotten', please utilize your mobile app or contact banking support.",passcode_forgotten
+I can't recall my password.,"To address your request regarding 'passcode forgotten', please utilize your mobile app or contact banking support.",passcode_forgotten
+What should I do if I don't know my password?,"To address your request regarding 'passcode forgotten', please utilize your mobile app or contact banking support.",passcode_forgotten
+What does it mean when a payment is pending?,"To address your request regarding 'pending card payment', please utilize your mobile app or contact banking support.",pending_card_payment
+Could you please tell me why my purchases from this morning say payment is pending?,"To address your request regarding 'pending card payment', please utilize your mobile app or contact banking support.",pending_card_payment
+The purchase I made is still pending.,"To address your request regarding 'pending card payment', please utilize your mobile app or contact banking support.",pending_card_payment
+Is there a problem with the payment that I see is still pending?,"To address your request regarding 'pending card payment', please utilize your mobile app or contact banking support.",pending_card_payment
+There is a payment that I made that hasn't gone through yet.,"To address your request regarding 'pending card payment', please utilize your mobile app or contact banking support.",pending_card_payment
+I would like to know why a withdraw I made for some cash shows up as pending.,"To address your request regarding 'pending cash withdrawal', please utilize your mobile app or contact banking support.",pending_cash_withdrawal
+Why is my cash withdrawal still showing as pending?,"To address your request regarding 'pending cash withdrawal', please utilize your mobile app or contact banking support.",pending_cash_withdrawal
+"I have the cash already, my account still shows up as pending.  How can my account be still pending?","To address your request regarding 'pending cash withdrawal', please utilize your mobile app or contact banking support.",pending_cash_withdrawal
+I tried to get cash out of the ATM but it is taking too long,"To address your request regarding 'pending cash withdrawal', please utilize your mobile app or contact banking support.",pending_cash_withdrawal
+Why is the cash withdrawal under pending?,"To address your request regarding 'pending cash withdrawal', please utilize your mobile app or contact banking support.",pending_cash_withdrawal
+How long does a top-up take to go through?,"To address your request regarding 'pending top up', please utilize your mobile app or contact banking support.",pending_top_up
+I am under the impression that my top up is still pending,"To address your request regarding 'pending top up', please utilize your mobile app or contact banking support.",pending_top_up
+How long will it take for my money to be deposited?,"To address your request regarding 'pending top up', please utilize your mobile app or contact banking support.",pending_top_up
+i put money on my card and i dont see it on the balance,"To address your request regarding 'pending top up', please utilize your mobile app or contact banking support.",pending_top_up
+I have a top-up that's still pending and wanted to know about it.,"To address your request regarding 'pending top up', please utilize your mobile app or contact banking support.",pending_top_up
+"i put in money for vacation and its not showing. i need that money today, how long will it take","To address your request regarding 'pending transfer', please utilize your mobile app or contact banking support.",pending_transfer
+I can't figure out why a transfer is still pending?,"To address your request regarding 'pending transfer', please utilize your mobile app or contact banking support.",pending_transfer
+"Transfers can take up to one day to process before departing for the beneficiary accounts. Please confirm that you've entered your account details correctly. SEPA transfers can take up to two working days, while SWIFT transfers can take up to five working days.","To address your request regarding 'pending transfer', please utilize your mobile app or contact banking support.",pending_transfer
+When will my transfer finish pending?,"To address your request regarding 'pending transfer', please utilize your mobile app or contact banking support.",pending_transfer
+"How long do transfers take, mine just says pending?","To address your request regarding 'pending transfer', please utilize your mobile app or contact banking support.",pending_transfer
+I have exceeded the number of PIN attempts,"To address your request regarding 'pin blocked', please utilize your mobile app or contact banking support.",pin_blocked
+I mistook my pin and now I am locked.  Can you unlock me?,"To address your request regarding 'pin blocked', please utilize your mobile app or contact banking support.",pin_blocked
+Please help me unblock my pin which I put the wrong one too many times.,"To address your request regarding 'pin blocked', please utilize your mobile app or contact banking support.",pin_blocked
+Help me unblock my account.  I entered the PIN wrong too many times.,"To address your request regarding 'pin blocked', please utilize your mobile app or contact banking support.",pin_blocked
+"I locked myself out of my account, how do I unblock my PIN?","To address your request regarding 'pin blocked', please utilize your mobile app or contact banking support.",pin_blocked
+Can my salary be received here?,"To address your request regarding 'receiving money', please utilize your mobile app or contact banking support.",receiving_money
+How can my boss pay me directly to the card?,"To address your request regarding 'receiving money', please utilize your mobile app or contact banking support.",receiving_money
+Salary in GBP has been received. Does it need to be configured into another place?,"To address your request regarding 'receiving money', please utilize your mobile app or contact banking support.",receiving_money
+I am paid by my employer in GBP; do I need to do anything in the app to indicate this?,"To address your request regarding 'receiving money', please utilize your mobile app or contact banking support.",receiving_money
+How can my friend give me money?,"To address your request regarding 'receiving money', please utilize your mobile app or contact banking support.",receiving_money
+"I don't see my refund money yet in my account. I asked the merchant a while ago for a refund, so I don't know what's taking so long.  Can you look into it and see if the money is there, just not in my account yet?","To address your request regarding 'Refund not showing up', please utilize your mobile app or contact banking support.",Refund_not_showing_up
+Why am I missing my refund,"To address your request regarding 'Refund not showing up', please utilize your mobile app or contact banking support.",Refund_not_showing_up
+Please help me.  I am still waiting on a refund.,"To address your request regarding 'Refund not showing up', please utilize your mobile app or contact banking support.",Refund_not_showing_up
+I requested a refund but am unable to see it in my account. Why is that?,"To address your request regarding 'Refund not showing up', please utilize your mobile app or contact banking support.",Refund_not_showing_up
+When will my refund come through,"To address your request regarding 'Refund not showing up', please utilize your mobile app or contact banking support.",Refund_not_showing_up
+How long does it take to get a refund on something I bought?,"To address your request regarding 'request refund', please utilize your mobile app or contact banking support.",request_refund
+Please tell me how to get a refund for something I bought.,"To address your request regarding 'request refund', please utilize your mobile app or contact banking support.",request_refund
+Can i cancel this purchase?,"To address your request regarding 'request refund', please utilize your mobile app or contact banking support.",request_refund
+I want to return an item for a refund can I do that?,"To address your request regarding 'request refund', please utilize your mobile app or contact banking support.",request_refund
+Can I request a refund,"To address your request regarding 'request refund', please utilize your mobile app or contact banking support.",request_refund
+I wanted to purchase something online but the payment was returned back to me. This has been going on for a couple of weeks. Please tell me what is going on here?,"To address your request regarding 'reverted card payment?', please utilize your mobile app or contact banking support.",reverted_card_payment?
+"I tried to use my debit card, but the payment did not work.","To address your request regarding 'reverted card payment?', please utilize your mobile app or contact banking support.",reverted_card_payment?
+"Hi, I had an issue with my card payment and It shows on my account that my payment went through. Then I got contacted from the seller saying ""they did not receive my payment"" then the payment was returned to my account. so I would like to see why it did that please.","To address your request regarding 'reverted card payment?', please utilize your mobile app or contact banking support.",reverted_card_payment?
+I think my card payment has been reverted,"To address your request regarding 'reverted card payment?', please utilize your mobile app or contact banking support.",reverted_card_payment?
+Tell me why my card payment would be reverted.,"To address your request regarding 'reverted card payment?', please utilize your mobile app or contact banking support.",reverted_card_payment?
+How do I use American express to top up my account?,"To address your request regarding 'supported cards and currencies', please utilize your mobile app or contact banking support.",supported_cards_and_currencies
+Which currencies do you accept for adding money?,"To address your request regarding 'supported cards and currencies', please utilize your mobile app or contact banking support.",supported_cards_and_currencies
+Is my credit card supported for top-ups?,"To address your request regarding 'supported cards and currencies', please utilize your mobile app or contact banking support.",supported_cards_and_currencies
+Am I able to add money into my account using my American Express?,"To address your request regarding 'supported cards and currencies', please utilize your mobile app or contact banking support.",supported_cards_and_currencies
+Can I use my American Express card to add money into my account?,"To address your request regarding 'supported cards and currencies', please utilize your mobile app or contact banking support.",supported_cards_and_currencies
+How do I deactivate my account?,"To address your request regarding 'terminate account', please utilize your mobile app or contact banking support.",terminate_account
+Remove my account immediately.,"To address your request regarding 'terminate account', please utilize your mobile app or contact banking support.",terminate_account
+Are you able to delete my account?,"To address your request regarding 'terminate account', please utilize your mobile app or contact banking support.",terminate_account
+How do I discontinue my account?,"To address your request regarding 'terminate account', please utilize your mobile app or contact banking support.",terminate_account
+please delete account,"To address your request regarding 'terminate account', please utilize your mobile app or contact banking support.",terminate_account
+Is there a top up fee for transfer?,"To address your request regarding 'top up by bank transfer charge', please utilize your mobile app or contact banking support.",top_up_by_bank_transfer_charge
+Will there be a charge for topping up by account with a SEPA transfer?,"To address your request regarding 'top up by bank transfer charge', please utilize your mobile app or contact banking support.",top_up_by_bank_transfer_charge
+What are the charges for receiving a SEPA transfer?,"To address your request regarding 'top up by bank transfer charge', please utilize your mobile app or contact banking support.",top_up_by_bank_transfer_charge
+Is there a charge for SEPA transfers?,"To address your request regarding 'top up by bank transfer charge', please utilize your mobile app or contact banking support.",top_up_by_bank_transfer_charge
+Will I be charged a fee for a SEPA transfer?,"To address your request regarding 'top up by bank transfer charge', please utilize your mobile app or contact banking support.",top_up_by_bank_transfer_charge
+What is the charge for using a Top up card in the US?,"To address your request regarding 'top up by card charge', please utilize your mobile app or contact banking support.",top_up_by_card_charge
+What is the fee for topping up a US card?,"To address your request regarding 'top up by card charge', please utilize your mobile app or contact banking support.",top_up_by_card_charge
+What fees are charged when I top up,"To address your request regarding 'top up by card charge', please utilize your mobile app or contact banking support.",top_up_by_card_charge
+Is there a charge for topping up by card?,"To address your request regarding 'top up by card charge', please utilize your mobile app or contact banking support.",top_up_by_card_charge
+Which US cards have top up charges?,"To address your request regarding 'top up by card charge', please utilize your mobile app or contact banking support.",top_up_by_card_charge
+"Help me please, I need to top up cash.","To address your request regarding 'top up by cash or cheque', please utilize your mobile app or contact banking support.",top_up_by_cash_or_cheque
+Do you have any options to top up with a cheque on my account?,"To address your request regarding 'top up by cash or cheque', please utilize your mobile app or contact banking support.",top_up_by_cash_or_cheque
+Is there somewhere I can send a check to add to my account?,"To address your request regarding 'top up by cash or cheque', please utilize your mobile app or contact banking support.",top_up_by_cash_or_cheque
+Will a cheque suffice?,"To address your request regarding 'top up by cash or cheque', please utilize your mobile app or contact banking support.",top_up_by_cash_or_cheque
+I can't find any option to top up with a cheque?,"To address your request regarding 'top up by cash or cheque', please utilize your mobile app or contact banking support.",top_up_by_cash_or_cheque
+I think my top-up has failed.,"To address your request regarding 'top up failed', please utilize your mobile app or contact banking support.",top_up_failed
+Top-up is not working,"To address your request regarding 'top up failed', please utilize your mobile app or contact banking support.",top_up_failed
+My top up is not working,"To address your request regarding 'top up failed', please utilize your mobile app or contact banking support.",top_up_failed
+"My top-up hasn't gone through, what happened?","To address your request regarding 'top up failed', please utilize your mobile app or contact banking support.",top_up_failed
+My top-up was rejected by an app.,"To address your request regarding 'top up failed', please utilize your mobile app or contact banking support.",top_up_failed
+What is the max amount of top-ups?,"To address your request regarding 'top up limits', please utilize your mobile app or contact banking support.",top_up_limits
+Are top-ups unlimited?,"To address your request regarding 'top up limits', please utilize your mobile app or contact banking support.",top_up_limits
+Can I increase my top-up maximum?,"To address your request regarding 'top up limits', please utilize your mobile app or contact banking support.",top_up_limits
+Can I top-up any amount?,"To address your request regarding 'top up limits', please utilize your mobile app or contact banking support.",top_up_limits
+What's the limit to how much I can top up?,"To address your request regarding 'top up limits', please utilize your mobile app or contact banking support.",top_up_limits
+"My top up did not show up as shown and my money has disappeared, can you help me fix this glitch problem?","To address your request regarding 'top up reverted', please utilize your mobile app or contact banking support.",top_up_reverted
+Has my top-up been cancelled?,"To address your request regarding 'top up reverted', please utilize your mobile app or contact banking support.",top_up_reverted
+"I topped up recently and saw the money go through, but now it's just gone? What's going on","To address your request regarding 'top up reverted', please utilize your mobile app or contact banking support.",top_up_reverted
+For what reason did my top-up get cancelled?,"To address your request regarding 'top up reverted', please utilize your mobile app or contact banking support.",top_up_reverted
+I think my top up has been reverted,"To address your request regarding 'top up reverted', please utilize your mobile app or contact banking support.",top_up_reverted
+My money I had was gone and I could not get gas!,"To address your request regarding 'topping up by card', please utilize your mobile app or contact banking support.",topping_up_by_card
+i can not see my top up,"To address your request regarding 'topping up by card', please utilize your mobile app or contact banking support.",topping_up_by_card
+I can't see my top up in my wallet!,"To address your request regarding 'topping up by card', please utilize your mobile app or contact banking support.",topping_up_by_card
+I want to transfer money using my credit card.,"To address your request regarding 'topping up by card', please utilize your mobile app or contact banking support.",topping_up_by_card
+"I tried topping up using my card, but the money is gone?","To address your request regarding 'topping up by card', please utilize your mobile app or contact banking support.",topping_up_by_card
+A transaction shows duplicate times.,"To address your request regarding 'transaction charged twice', please utilize your mobile app or contact banking support.",transaction_charged_twice
+There is a repeat charge for the same item,"To address your request regarding 'transaction charged twice', please utilize your mobile app or contact banking support.",transaction_charged_twice
+How can I fix this?  There is a double charge on my account.,"To address your request regarding 'transaction charged twice', please utilize your mobile app or contact banking support.",transaction_charged_twice
+My card got charged twice for the same thing!,"To address your request regarding 'transaction charged twice', please utilize your mobile app or contact banking support.",transaction_charged_twice
+"My husband and I went out for our weekly ""dinner and a movie,"" and it was my turn to pick up the check. Now I see that my card was charged twice. Who should I contact about negating the second charge and getting my card credited?","To address your request regarding 'transaction charged twice', please utilize your mobile app or contact banking support.",transaction_charged_twice
+"I was transferring some money to a friend, which I thought would be free, but I see there is a charge.  What's up with that?","To address your request regarding 'transfer fee charged', please utilize your mobile app or contact banking support.",transfer_fee_charged
+"There is a fee for a transfer, please explain that to me.","To address your request regarding 'transfer fee charged', please utilize your mobile app or contact banking support.",transfer_fee_charged
+I didn't know there was a charge for tranferring. What is the charge?,"To address your request regarding 'transfer fee charged', please utilize your mobile app or contact banking support.",transfer_fee_charged
+"I transferred money, why was charged for an extra fee?","To address your request regarding 'transfer fee charged', please utilize your mobile app or contact banking support.",transfer_fee_charged
+When I made a transfer I was charged extra.,"To address your request regarding 'transfer fee charged', please utilize your mobile app or contact banking support.",transfer_fee_charged
+I want to transfer money. How do I do that for my account?,"To address your request regarding 'transfer into account', please utilize your mobile app or contact banking support.",transfer_into_account
+How do I transfer money into my account?,"To address your request regarding 'transfer into account', please utilize your mobile app or contact banking support.",transfer_into_account
+How can I link my bank to my top up account?,"To address your request regarding 'transfer into account', please utilize your mobile app or contact banking support.",transfer_into_account
+I have an account that is empty of funds. Can I transfer some from another bank?,"To address your request regarding 'transfer into account', please utilize your mobile app or contact banking support.",transfer_into_account
+HOW DO I TRANSFER MONEY FROM MY BANK ACCOUNT?,"To address your request regarding 'transfer into account', please utilize your mobile app or contact banking support.",transfer_into_account
+I am worried that too much time has gone by for a transfer to be completed.,"To address your request regarding 'transfer not received by recipient', please utilize your mobile app or contact banking support.",transfer_not_received_by_recipient
+What is the time frame that it usually takes for a transfer to come through? I have a friend needing it immediately but it has yet to come through.,"To address your request regarding 'transfer not received by recipient', please utilize your mobile app or contact banking support.",transfer_not_received_by_recipient
+My money transaction can't be seen by the person I sent it to,"To address your request regarding 'transfer not received by recipient', please utilize your mobile app or contact banking support.",transfer_not_received_by_recipient
+"How long does it typically take a transfer to go through?  I sent some money to a friend earlier today, and she really needs it.  It still is a pending transfer, even though I sent it a few hours ago.","To address your request regarding 'transfer not received by recipient', please utilize your mobile app or contact banking support.",transfer_not_received_by_recipient
+"I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number definitely is the right one, I've checked that already.","To address your request regarding 'transfer not received by recipient', please utilize your mobile app or contact banking support.",transfer_not_received_by_recipient
+How long am I to wait before the transfer gets to my account?,"To address your request regarding 'transfer timing', please utilize your mobile app or contact banking support.",transfer_timing
+Will the transfer show up in my account soon?,"To address your request regarding 'transfer timing', please utilize your mobile app or contact banking support.",transfer_timing
+What time will a transfer from the US take?,"To address your request regarding 'transfer timing', please utilize your mobile app or contact banking support.",transfer_timing
+When will the money reach my  account?,"To address your request regarding 'transfer timing', please utilize your mobile app or contact banking support.",transfer_timing
+How long does it take to get my money,"To address your request regarding 'transfer timing', please utilize your mobile app or contact banking support.",transfer_timing
+Can you help me with proving my identity?,"To address your request regarding 'unable to verify identity', please utilize your mobile app or contact banking support.",unable_to_verify_identity
+What proof do you need for my identification?,"To address your request regarding 'unable to verify identity', please utilize your mobile app or contact banking support.",unable_to_verify_identity
+Are there any reasons that my identity wouldn't be accepted even though everything I've provided is factual?,"To address your request regarding 'unable to verify identity', please utilize your mobile app or contact banking support.",unable_to_verify_identity
+I am having some difficulty verifying my id.,"To address your request regarding 'unable to verify identity', please utilize your mobile app or contact banking support.",unable_to_verify_identity
+I am not able to verify my id. Why?,"To address your request regarding 'unable to verify identity', please utilize your mobile app or contact banking support.",unable_to_verify_identity
+What do you require for identity verification?,"To address your request regarding 'verify my identity', please utilize your mobile app or contact banking support.",verify_my_identity
+How can I prove I am me?,"To address your request regarding 'verify my identity', please utilize your mobile app or contact banking support.",verify_my_identity
+I need to verify my identity. How do I do that?,"To address your request regarding 'verify my identity', please utilize your mobile app or contact banking support.",verify_my_identity
+How do I verify my identity?,"To address your request regarding 'verify my identity', please utilize your mobile app or contact banking support.",verify_my_identity
+How do I verify my identity online,"To address your request regarding 'verify my identity', please utilize your mobile app or contact banking support.",verify_my_identity
+where exactly does money come from,"To address your request regarding 'verify source of funds', please utilize your mobile app or contact banking support.",verify_source_of_funds
+Where did my money come from?,"To address your request regarding 'verify source of funds', please utilize your mobile app or contact banking support.",verify_source_of_funds
+Can I check to see where the funds came from?,"To address your request regarding 'verify source of funds', please utilize your mobile app or contact banking support.",verify_source_of_funds
+What are the sources for the funds in my account?,"To address your request regarding 'verify source of funds', please utilize your mobile app or contact banking support.",verify_source_of_funds
+need to know where money comes from,"To address your request regarding 'verify source of funds', please utilize your mobile app or contact banking support.",verify_source_of_funds
+Do you know how I can verify that I did a top-up to my card?,"To address your request regarding 'verify top up', please utilize your mobile app or contact banking support.",verify_top_up
+where is the code for verifying the top up card?,"To address your request regarding 'verify top up', please utilize your mobile app or contact banking support.",verify_top_up
+The top-up card is verified how?,"To address your request regarding 'verify top up', please utilize your mobile app or contact banking support.",verify_top_up
+Tell me about verifying top-up,"To address your request regarding 'verify top up', please utilize your mobile app or contact banking support.",verify_top_up
+What is the verification code for my top up card?,"To address your request regarding 'verify top up', please utilize your mobile app or contact banking support.",verify_top_up
+Why isn't my disposable virtual card working?,"To address your request regarding 'virtual card not working', please utilize your mobile app or contact banking support.",virtual_card_not_working
+Can I use my virtual card to complete transactions for memberships?,"To address your request regarding 'virtual card not working', please utilize your mobile app or contact banking support.",virtual_card_not_working
+Why won't my virtual card work?,"To address your request regarding 'virtual card not working', please utilize your mobile app or contact banking support.",virtual_card_not_working
+My virtual card is just not going through.,"To address your request regarding 'virtual card not working', please utilize your mobile app or contact banking support.",virtual_card_not_working
+My virtual card isn't working.,"To address your request regarding 'virtual card not working', please utilize your mobile app or contact banking support.",virtual_card_not_working
+Is there a way I can have a mastercard?,"To address your request regarding 'visa or mastercard', please utilize your mobile app or contact banking support.",visa_or_mastercard
+is it just visa or can i also use mastercard?,"To address your request regarding 'visa or mastercard', please utilize your mobile app or contact banking support.",visa_or_mastercard
+I do not want a VISA card.,"To address your request regarding 'visa or mastercard', please utilize your mobile app or contact banking support.",visa_or_mastercard
+"I prefer using Mastercard, can I substitute?","To address your request regarding 'visa or mastercard', please utilize your mobile app or contact banking support.",visa_or_mastercard
+I prefer Mastecard.,"To address your request regarding 'visa or mastercard', please utilize your mobile app or contact banking support.",visa_or_mastercard
+Why do you have an identity check?,"To address your request regarding 'why verify identity', please utilize your mobile app or contact banking support.",why_verify_identity
+I do not feel comfortable verifying my identity.,"To address your request regarding 'why verify identity', please utilize your mobile app or contact banking support.",why_verify_identity
+Why on earth do you need so much personal id info from me?,"To address your request regarding 'why verify identity', please utilize your mobile app or contact banking support.",why_verify_identity
+DO you know the reason for the identity check?,"To address your request regarding 'why verify identity', please utilize your mobile app or contact banking support.",why_verify_identity
+I answered so many questions about my identity. Why do you need this info?,"To address your request regarding 'why verify identity', please utilize your mobile app or contact banking support.",why_verify_identity
+Why did I only receive a partial amount of what I tried to withdraw?,"To address your request regarding 'wrong amount of cash received', please utilize your mobile app or contact banking support.",wrong_amount_of_cash_received
+my atm transaction was wrong,"To address your request regarding 'wrong amount of cash received', please utilize your mobile app or contact banking support.",wrong_amount_of_cash_received
+why did i only get 20.00,"To address your request regarding 'wrong amount of cash received', please utilize your mobile app or contact banking support.",wrong_amount_of_cash_received
+Why is my cash request and the amount I received different?,"To address your request regarding 'wrong amount of cash received', please utilize your mobile app or contact banking support.",wrong_amount_of_cash_received
+"I tried to withdraw $100, all it gave me was $20.","To address your request regarding 'wrong amount of cash received', please utilize your mobile app or contact banking support.",wrong_amount_of_cash_received
+The wrong exchange rate was applied to me while pulling out cash.,"To address your request regarding 'wrong exchange rate for cash withdrawal', please utilize your mobile app or contact banking support.",wrong_exchange_rate_for_cash_withdrawal
+I got less cash because of the exchange rate.,"To address your request regarding 'wrong exchange rate for cash withdrawal', please utilize your mobile app or contact banking support.",wrong_exchange_rate_for_cash_withdrawal
+Why is the fee for taking money out so high?  I feel I was overcharged and I would have never used this ATM if I would have known ahead of time.,"To address your request regarding 'wrong exchange rate for cash withdrawal', please utilize your mobile app or contact banking support.",wrong_exchange_rate_for_cash_withdrawal
+I believe a wrong exchange rate was applied towards a cash transaction I made abroad.,"To address your request regarding 'wrong exchange rate for cash withdrawal', please utilize your mobile app or contact banking support.",wrong_exchange_rate_for_cash_withdrawal
+"When I got my cash, the amount was not what it should have been, based on the exchange rate.","To address your request regarding 'wrong exchange rate for cash withdrawal', please utilize your mobile app or contact banking support.",wrong_exchange_rate_for_cash_withdrawal
